@@ -13,10 +13,10 @@ Originally created as part of the *Security of Big Data Analytics* course at **P
 ## Key Visualizations
 
 ### 1. Cost of Living Spectrum (Extremes vs. Global Average)
-![Cost of Living Spectrum](images/cost_spectrum.png)
+![Cost of Living Spectrum](global-cost-of-living-analysis/images/cost_spectrum.png)
 
 ### 2. Infrastructure vs. Rent ("The Nomad Sweet Spot")
-![Infrastructure vs Rent](images/nomad_sweet_spot.png)
+![Infrastructure vs Rent](global-cost-of-living-analysis/images/nomad_sweet_spot.png)
 
 ## Top 7 "Hidden Gems" for Remote Work
 Countries offering above-average local purchasing power (`> 70`) at a lower-than-average cost of living (`< 100`):
