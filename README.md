@@ -56,4 +56,4 @@ pip install -r requirements.txt
 jupyter notebook notebooks/cost_of_living_analysis.ipynb
 ```
 
-Full methodology and country-by-country breakdown are available in the [PDF Report](docs/166882_SBDA_project.pdf).
+Full methodology and country-by-country breakdown are available in the [PDF Report](global-cost-of-living-analysis/docs/BDA_project.pdf).
