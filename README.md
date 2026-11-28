@@ -1,6 +1,3 @@
-# global-cost-of-living-analysis
-Data-driven analysis of global cost of living and purchasing power across 121 countries to identify optimal destinations for remote work (Python, Pandas, Seaborn).
-
 # Global Cost of Living & Purchasing Power Analysis for Digital Nomads
 
 ## Overview
